@@ -1,4 +1,4 @@
-package com.example.nexusai5
+package com.nexus.ai5
 
 import android.app.Activity
 import android.os.Bundle
